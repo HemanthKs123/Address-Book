@@ -1,0 +1,1 @@
+Address Book is a simple console application which helps to manage contacts by storing names, phone numbers, email id & addresses. It allows users to add, search, update, save and delete contact information using basic input and output operations.
